@@ -40,7 +40,7 @@ Each script prints the PID gains and response metrics in the Command Window, the
 | `Normal_Pid.m` | Tunes a PID controller with MATLAB's `pidtune` and reports rise time, settling time, and overshoot. |
 | `PSO_PID_Tuning.m` | Tunes PID gains with a global-best particle swarm, reports IAE and step-response metrics, and plots response and convergence. |
 | `DE_PID_Tuning.m` | Tunes PID gains with Differential Evolution (`DE/best/1/bin`), reports IAE and step-response metrics, and plots response and convergence. |
-| `outputs/` | Saved output plots, if included in the checkout. |
+| `outputs/` | Saved output plots. |
 
 ## Optimization objective
 
